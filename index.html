@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AnatoÁvalos | Laboratorio Anatómico Interactivo</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">AA</div>
+    <div><strong>Anato<span>Ávalos</span></strong><small>LABORATORIO ANATÓMICO</small></div>
+  </div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#reto">Reto</a>
+    <a href="#resultado">Resultados</a>
+  </nav>
+  <button class="mode" id="modeBtn">☾</button>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">APRENDIZAJE INTERACTIVO · ANATOMÍA HUMANA</p>
+    <h1>Descubre la anatomía<br><span>jugando.</span></h1>
+    <p class="lead">Una experiencia dinámica para identificar estructuras anatómicas, poner a prueba tus conocimientos y avanzar por niveles.</p>
+    <div class="actions">
+      <button class="primary" onclick="startQuiz()">Comenzar reto <b>→</b></button>
+      <a class="ghost" href="#como-funciona">¿Cómo funciona?</a>
+    </div>
+    <div class="stats">
+      <div><b>01</b><span>Explora</span></div>
+      <div><b>02</b><span>Responde</span></div>
+      <div><b>03</b><span>Domina</span></div>
+    </div>
+  </div>
+  <div class="anatomy-card">
+    <div class="orbit o1"></div><div class="orbit o2"></div>
+    <div class="human">◉<br><span>ANATOMÍA</span></div>
+    <div class="label l1">SISTEMA NERVIOSO</div>
+    <div class="label l2">ESTUDIO VISUAL</div>
+    <div class="label l3">NIVEL 01</div>
+  </div>
+</section>
+
+<section id="como-funciona" class="how">
+  <div class="section-head"><p class="eyebrow">MÉTODO</p><h2>Aprende en tres movimientos</h2></div>
+  <div class="steps">
+    <article><i>01</i><h3>Observa</h3><p>Analiza la estructura y las pistas visuales antes de responder.</p></article>
+    <article><i>02</i><h3>Responde</h3><p>Elige la alternativa correcta. Cada respuesta correcta vale 1 punto.</p></article>
+    <article><i>03</i><h3>Progresa</h3><p>Acumula puntos, revisa tus errores y mide tu avance.</p></article>
+  </div>
+</section>
+
+<section id="reto" class="quiz-section">
+  <div class="quiz-shell">
+    <aside class="progress-panel">
+      <p class="eyebrow">RETO ANATÓMICO</p>
+      <h2>Explora<br>el sistema nervioso</h2>
+      <p>Responde las preguntas y consigue la mayor puntuación posible.</p>
+      <div class="level"><span>NIVEL</span><b id="level">01</b></div>
+      <div class="bar"><div id="progress"></div></div>
+      <small id="counter">Pregunta 1 de 20</small>
+    </aside>
+    <div class="question-area">
+      <div class="question-top"><span id="tag">SISTEMA NERVIOSO</span><span id="points">+1 punto</span></div>
+      <div class="question-visual">
+        <img id="questionImage" src="img/01.jpeg" alt="Imagen anatómica">
+        <div class="image-overlay">ANATOMÍA VISUAL</div>
+      </div>
+      <p id="imageCaption" class="image-caption"></p>
+      <h3 id="question">¿Cuál de estas estructuras pertenece al sistema muscular?</h3>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback"></div>
+      <button id="nextBtn" class="primary next" onclick="nextQuestion()" disabled>Siguiente pregunta →</button>
+    </div>
+  </div>
+</section>
+
+<section id="resultado" class="result-section">
+  <div class="result-card">
+    <p class="eyebrow">MISIÓN COMPLETADA</p>
+    <h2 id="resultTitle">Tu recorrido anatómico</h2>
+    <div class="score"><strong id="score">0</strong><span>/ 20</span></div>
+    <p id="message">Completa el reto para conocer tu resultado.</p>
+    <div class="result-grid">
+      <div><span>Aciertos</span><b id="correct">0</b></div>
+      <div><span>Errores</span><b id="wrong">0</b></div>
+      <div><span>Precisión</span><b id="accuracy">0%</b></div>
+    </div>
+    <button class="primary" onclick="restart()">Repetir reto ↻</button>
+    <button class="ghost report" onclick="window.print()">Imprimir reporte</button>
+  </div>
+</section>
+</main>
+
+<footer><span>AnatoÁvalos</span> · Laboratorio Anatómico Interactivo · 2026</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
